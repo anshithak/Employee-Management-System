@@ -1,3 +1,6 @@
+<img width="1987" height="885" alt="Screenshot 2026-05-05 104946" src="https://github.com/user-attachments/assets/b3ca2e73-91aa-4424-bb55-f2aaa4198ecc" />
+<img width="1555" height="1241" alt="Screenshot 2026-05-05 104905" src="https://github.com/user-attachments/assets/ac794c90-dbe9-42e2-b9e5-275ae2247171" />
+<img width="2178" height="1178" alt="Screenshot 2026-05-05 104721" src="https://github.com/user-attachments/assets/67ea0214-364b-4084-a2cf-13b512830d98" />
 # Employee Management System (Vue.js + Axios + MockAPI + Bootstrap)
 
 A dynamic, full-featured Employee Management Web Application built with **Vue 3**, **Axios**, **MockAPI**, and **Bootstrap 5** that performs complete **CRUD** operations.
